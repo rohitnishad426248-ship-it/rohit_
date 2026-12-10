@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA International University</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<script src="script.js" defer></script>
+<header>
+    <div class="logo">
+        NEXORA
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#academics">Academics</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="./videos/campus.mp4" type="video/mp4">
+    </video>
+
+    <h1>WELCOME TO NEXORA</h1>
+    <h2>International University</h2>
+    <p>Shaping the Next Era of Education.</p>
+    <button onclick="document.querySelector('#academics').scrollIntoView({ behavior: 'smooth' })">
+    Explore More
+</button>
+</section>
+
+<section class="about" id="about">
+    <h2>About NEXORA</h2>
+    <p>
+        NEXORA International University is dedicated to
+        providing quality education, innovation and
+        global learning opportunities.
+    </p>
+    <img src="images/campus.png" alt="NEXORA University Campus">
+</section>
+
+<section class="courses" id="academics">
+    <h2>Our Courses</h2>
+
+    <div class="course-card">
+        <img src="images/computer-science.png" alt="Computer Science">
+        <h3>Computer Science</h3>
+        <p>Explore the world of technology and innovation.</p>
+    </div>
+
+    <div class="course-card">
+        <img src="images/business.png" alt="Business Administration">
+        <h3>Business Administration</h3>
+        <p>Develop leadership and management skills.</p>
+    </div>
+
+    <div class="course-card">
+        <img src="images/artificial-intelligence.png" alt="Artificial Intelligence">
+        <h3>Artificial Intelligence</h3>
+        <p>Discover the future of intelligent technology.</p>
+    </div>
+</section>
+
+<section class="campus-slider">
+    <h2>Explore Our Campus</h2>
+
+    <div class="slider">
+        <img src="images/campus1.jpg" class="slide active">
+        <img src="images/campus2.jpg" class="slide">
+        <img src="images/campus3.jpg" class="slide">
+        <img src="images/campus4.jpg" class="slide">
+
+        <button class="prev" onclick="changeSlide(-1)">❮</button>
+        <button class="next" onclick="changeSlide(1)">❯</button>
+    </div>
+<div class="slider-dots">
+    <button class="dot active" onclick="goToSlide(0)"></button>
+    <button class="dot" onclick="goToSlide(1)"></button>
+    <button class="dot" onclick="goToSlide(2)"></button>
+    <button class="dot" onclick="goToSlide(3)"></button>
+</div>
+</section>
+
+<section class="campus-life">
+    <h2>Campus Life</h2>
+    <p>Experience learning beyond the classroom.</p>
+
+    <div class="campus-card">
+        <img src="images/library.jpg" alt="University Library">
+        <h3>University Library</h3>
+        <p>A peaceful place to learn and explore.</p>
+    </div>
+
+    <div class="campus-card">
+        <img src="images/student-life.jpg" alt="Student Life">
+        <h3>Student Life</h3>
+        <p>Build friendships and discover new opportunities.</p>
+    </div>
+
+    <div class="campus-card">
+        <img src="images/sports.png" alt="Sports Activities">
+        <h3>Sports & Activities</h3>
+        <p>Stay active and develop teamwork.</p>
+    </div>
+</section>
+
+<section class="facilities">
+    <h2>Our University Facilities</h2>
+    <p>Modern facilities for a better learning experience.</p>
+
+    <div class="facility-card">
+        <img src="images/computer lab.png" alt="Computer Lab">
+        <h3>Computer Lab</h3>
+        <p>Advanced computers and modern technology.</p>
+    </div>
+
+    <div class="facility-card">
+        <img src="images/auditorium.png" alt="Auditorium">
+        <h3>Auditorium</h3>
+        <p>A modern space for events and seminars.</p>
+    </div>
+
+    <div class="facility-card">
+        <img src="images/hostel.png" alt="University Hostel">
+        <h3>University Hostel</h3>
+        <p>Comfortable accommodation for students.</p>
+    </div>
+
+    <div class="facility-card">
+        <img src="images/cafeteria.png" alt="Cafeteria">
+        <h3>Cafeteria</h3>
+        <p>Fresh meals and a relaxing environment.</p>
+    </div>
+</section>
+
+<section class="research" id="research">
+    <h2>Research & Innovation</h2>
+    <p>Exploring new ideas and creating tomorrow's technology.</p>
+
+    <div class="research-card">
+        <img src="images/Ai research.png" alt="AI Research">
+        <h3>Artificial Intelligence</h3>
+        <p>Discover intelligent technologies and future innovations.</p>
+    </div>
+
+    <div class="research-card">
+        <img src="images/Robotics lab.png" alt="Robotics Lab">
+        <h3>Robotics Laboratory</h3>
+        <p>Explore robotics, automation and smart machines.</p>
+    </div>
+
+    <div class="research-card">
+        <img src="images/Innovation.png" alt="Innovation Centre">
+        <h3>Innovation Centre</h3>
+        <p>Transform creative ideas into meaningful solutions.</p>
+    </div>
+</section>
+
+<section class="international">
+    <h2>International Students</h2>
+    <p>Connecting cultures and creating global opportunities.</p>
+
+    <div class="international-card">
+        <img src="images/global-education.png" alt="Global Education">
+        <h3>Global Education</h3>
+        <p>Experience world-class education with a global perspective.</p>
+    </div>
+
+    <div class="international-card">
+        <img src="images/international-admissions.png" alt="International Admissions">
+        <h3>International Admissions</h3>
+        <p>Discover opportunities to study at NEXORA University.</p>
+    </div>
+
+    <div class="international-card">
+        <img src="images/student-exchange.png" alt="Student Exchange">
+        <h3>Student Exchange</h3>
+        <p>Explore different cultures through global exchange programs.</p>
+    </div>
+</section>
+
+<section class="achievements">
+    <h2>Achievements & Awards</h2>
+    <p>Celebrating excellence, innovation and success.</p>
+
+    <div class="achievement-card">
+        <img src="images/academic-awards.png" alt="Academic Excellence">
+        <h3>Academic Excellence</h3>
+        <p>Recognizing outstanding academic performance.</p>
+    </div>
+
+    <div class="achievement-card">
+        <img src="images/research-awards.png" alt="Research Awards">
+        <h3>Research Awards</h3>
+        <p>Celebrating innovative research and discoveries.</p>
+    </div>
+
+    <div class="achievement-card">
+        <img src="images/sports-awards.png" alt="Sports Achievements">
+        <h3>Sports Achievements</h3>
+        <p>Honoring teamwork, talent and sporting spirit.</p>
+    </div>
+
+    <div class="achievement-card">
+        <img src="images/global-awards.png" alt="Global Recognition">
+        <h3>Global Recognition</h3>
+        <p>Showcasing excellence on the international stage.</p>
+    </div>
+</section>
+
+<section class="why-nexora">
+    <h2>Why Choose NEXORA?</h2>
+    <p>Discover what makes our university different.</p>
+
+    <div class="why-card">
+        <div class="why-icon">🎓</div>
+        <h3>World-Class Education</h3>
+        <p>Learn through modern teaching methods and quality education.</p>
+    </div>
+
+    <div class="why-card">
+        <div class="why-icon">👨‍🏫</div>
+        <h3>Expert Faculty</h3>
+        <p>Learn from experienced teachers and industry experts.</p>
+    </div>
+
+    <div class="why-card">
+        <div class="why-icon">💻</div>
+        <h3>Modern Technology</h3>
+        <p>Explore advanced tools and digital learning facilities.</p>
+    </div>
+
+    <div class="why-card">
+        <div class="why-icon">🌍</div>
+        <h3>Global Opportunities</h3>
+        <p>Discover international learning opportunities.</p>
+    </div>
+
+    <div class="why-card">
+        <div class="why-icon">🚀</div>
+        <h3>Career Development</h3>
+        <p>Build skills for your future career.</p>
+    </div>
+
+    <div class="why-card">
+        <div class="why-icon">🏛️</div>
+        <h3>Smart Campus</h3>
+        <p>Experience a modern and technology-enabled campus.</p>
+    </div>
+</section>
+
+<section class="testimonials">
+    <h2>What Our Students Say</h2>
+    <p>Real experiences from our university community.</p>
+
+    <div class="testimonial-card">
+        <img src="images/student-1.png" alt="Student 1">
+        <h3>Alex Johnson</h3>
+        <h4>Computer Science</h4>
+        <div class="stars">★★★★★</div>
+        <p>"NEXORA has helped me develop my technical skills and confidence."</p>
+    </div>
+
+    <div class="testimonial-card">
+        <img src="images/student-2.png" alt="Student 2">
+        <h3>Sarah Williams</h3>
+        <h4>Business Administration</h4>
+        <div class="stars">★★★★★</div>
+        <p>"The learning environment and campus facilities are excellent."</p>
+    </div>
+
+    <div class="testimonial-card">
+        <img src="images/student-3.png" alt="Student 3">
+        <h3>Daniel Smith</h3>
+        <h4>Artificial Intelligence</h4>
+        <div class="stars">★★★★★</div>
+        <p>"I enjoy learning new technologies and exploring innovative ideas."</p>
+    </div>
+</section>
+
+<!-- UNIVERSITY STATISTICS -->
+<section class="statistics">
+
+    <h2>NEXORA at a Glance</h2>
+    <p>Our Community and Global Reach</p>
+
+    <div class="stat-card">
+        <h3><span class="counter" data-target="25000">0</span>+</h3>
+        <p>Students</p>
+    </div>
+
+    <div class="stat-card">
+        <h3><span class="counter" data-target="120">0</span>+</h3>
+        <p>Courses</p>
+    </div>
+
+    <div class="stat-card">
+        <h3><span class="counter" data-target="50">0</span>+</h3>
+        <p>Countries</p>
+    </div>
+
+    <div class="stat-card">
+        <h3><span class="counter" data-target="500">0</span>+</h3>
+        <p>Expert Faculty</p>
+    </div>
+
+</section>
+
+<section class="admission" id="admissions">
+    <h2>Admissions Open</h2>
+    <p>
+        Begin your journey with NEXORA International University.
+        Explore new opportunities and build your future.
+    </p>
+
+    <button onclick="document.querySelector('.admission-form').scrollIntoView({ behavior: 'smooth' })">
+    Apply Now
+</button>
+
+    <form class="admission-form" id="admissionForm">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name">
+
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Select Course</label>
+        <select>
+            <option>Select your course</option>
+            <option>Computer Science</option>
+            <option>Business Administration</option>
+            <option>Artificial Intelligence</option>
+        </select>
+
+        <label>Date of Birth</label>
+        <input type="date">
+
+        <button type="submit">Submit Application</button>
+    </form>
+</section>
+
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>We are here to help you. Connect with NEXORA.</p>
+
+    <div class="contact-card">
+        <div class="contact-icon">📧</div>
+        <h3>Email Us</h3>
+        <p>info@nexora.edu</p>
+    </div>
+
+    <div class="contact-card">
+        <div class="contact-icon">📞</div>
+        <h3>Call Us</h3>
+        <p>+91 00000 00000</p>
+    </div>
+
+    <div class="contact-card">
+        <div class="contact-icon">📍</div>
+        <h3>Visit Us</h3>
+        <p>NEXORA International University</p>
+    </div>
+</section>
+
+<footer>
+    <h3>NEXORA INTERNATIONAL UNIVERSITY</h3>
+    <p>Shaping the Next Era of Education.</p>
+    <p>© 2026 NEXORA. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

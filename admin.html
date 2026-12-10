@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+    <script src="admin.js" defer></script>
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+            <div class="logo">NEXORA<span>.</span></div>
+            <p class="admin-label">ADMIN PANEL</p>
+
+            <nav>
+                <a href="#dashboard" class="active">▦ Dashboard</a>
+                <a href="#applications">▤ Applications</a>
+                <a href="index.html">⌂ Main Website</a>
+                <button id="logoutBtn" class="logout-btn">
+    ↪ Logout
+</button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Admin Portal</p>
+                <small>NEXORA University © 2026</small>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h2>Dashboard Overview</h2>
+                    <p>Welcome to NEXORA Administration</p>
+                </div>
+                <div class="admin-profile">
+                    <div class="avatar">A</div>
+                    <div>
+                        <strong>Administrator</strong>
+                        <small>System Admin</small>
+                    </div>
+                </div>
+            </header>
+
+            <section id="dashboard" class="stats">
+
+                <div class="stat-card">
+                    <span>Total Applications</span>
+                    <h2 id="totalApplications">0</h2>
+                    <p>All submitted applications</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>Computer Science</span>
+                    <h2 id="computerCount">0</h2>
+                    <p>Course applications</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>Business Administration</span>
+                    <h2 id="businessCount">0</h2>
+                    <p>Course applications</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>Artificial Intelligence</span>
+                    <h2 id="aiCount">0</h2>
+                    <p>Course applications</p>
+                </div>
+
+            </section>
+
+            <section id="applications" class="applications">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Student Applications</h2>
+                        <p>Manage submitted admission applications</p>
+                    </div>
+                    <button id="refreshBtn">↻ Refresh</button>
+                </div>
+
+                <div class="filters">
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search by student name or email..."
+                    >
+
+                    <select id="courseFilter">
+                        <option value="all">All Courses</option>
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Business Administration">Business Administration</option>
+                        <option value="Artificial Intelligence">Artificial Intelligence</option>
+                    </select>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Student Name</th>
+                                <th>Email Address</th>
+                                <th>Course</th>
+                                <th>Date of Birth</th>
+                                <th>Submitted On</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="applicationTable">
+                        </tbody>
+                    </table>
+                </div>
+
+                <p id="emptyMessage" class="empty-message">
+                    No applications found.
+                </p>
+
+            </section>
+
+            <footer>
+                © 2026 NEXORA International University. Admin Dashboard.
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>
